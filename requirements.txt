@@ -3,6 +3,8 @@ fastapi
 uvicorn[standard]
 pydantic
 python-dotenv
+gunicorn
+
 
 # Optional: for async improvements
 httpx
